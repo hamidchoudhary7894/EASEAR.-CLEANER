@@ -24,6 +24,9 @@
 
 
 
+<!-- AOS CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
 
 </head>
 <body>
@@ -142,11 +145,11 @@
   <!-- ====================section III=====================  -->
 
   <section class="about-container">
-    <div class="featured">
+    <div class="featured" data-aos="fade-down">
       <h2>Featured product</h2>
       <p>Bring called seed first of third give itself now ment</p>
     </div>
-      <div class="about-product container ">
+      <div class="about-product container " data-aos="flip-down">
         <div class="img-product">
           <div class="image-container">
             <img src="/assets/images/about/f-p-1.jpg" alt="#" width="320px">
@@ -525,6 +528,17 @@
          document.getElementById('nav-links').classList.toggle('active');
      });
    </script>
+
+
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 2000 // 2000ms = 2 seconds
+  });
+</script>
+
 
 
 
